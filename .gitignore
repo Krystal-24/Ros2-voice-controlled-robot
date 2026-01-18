@@ -1,6 +1,15 @@
+# ROS 2 build files
 build/
 install/
 log/
+
+# Python cache
 *.pyc
 __pycache__/
+
+# IDE
 .vscode/
+
+# Audio files
+*.wav
+
